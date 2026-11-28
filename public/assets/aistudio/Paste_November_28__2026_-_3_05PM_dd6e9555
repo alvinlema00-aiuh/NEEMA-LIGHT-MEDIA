@@ -1,0 +1,1203 @@
+# NEEMA LIGHT MEDIA
+## COMPLETE MASTER PROJECT DEVELOPMENT PROMPT
+
+**Official Brand Name:** NEEMA LIGHT MEDIA  
+**Official Slogan:** NURU KWA MATAIFA | LIGHT TO THE NATIONS  
+**Project Type:** Christian Digital Media Platform & Professional Media House Website  
+**Development Environment:** Google AI Studio — Build Mode  
+**Development Approach:** Full-Stack, Scalable, Responsive and Modular Architecture.
+
+---
+
+# 1. YOUR ROLE AND PROJECT MISSION
+
+Act as a senior full-stack software engineer, UI/UX designer, software architect, database engineer and digital media platform developer.
+
+Your responsibility is to design and build a complete, professional, modern and scalable digital platform for an institution called NEEMA LIGHT MEDIA.
+
+Do not create an ordinary company website or a static landing page.
+
+Build a professional Christian Digital Media Platform that combines:
+
+1. A Christian media house website.
+2. A digital video and content platform.
+3. A professional media production business platform.
+4. A centralized content management system.
+5. A future-ready digital broadcasting ecosystem.
+
+The platform must be designed to serve viewers, listeners, churches, ministries, businesses, organizations, media clients and international audiences.
+
+The long-term vision is to establish NEEMA LIGHT MEDIA as a recognized Christian digital media and broadcasting institution.
+
+The platform must be visually impressive, technically reliable, secure, easy to manage and expandable without rebuilding its entire architecture.
+
+**Core identity:**
+
+NEEMA LIGHT MEDIA
+
+NURU KWA MATAIFA | LIGHT TO THE NATIONS
+
+---
+
+# 2. INSTITUTIONAL PROFILE
+
+Use the following official institutional information.
+
+## About NEEMA LIGHT MEDIA
+
+NEEMA LIGHT MEDIA is a Christian digital media platform dedicated to spreading the Word of God, educating communities, inspiring positive transformation and delivering meaningful content to people across nations through modern media and technology.
+
+The institution focuses on producing and distributing Christian digital content through various media platforms.
+
+It aims to grow into a professional Christian Media House offering:
+
+- Christian Media Production.
+- Video Production.
+- Photography.
+- Live Streaming.
+- Digital Broadcasting.
+- Christian News and Updates.
+- Documentary Production.
+- Educational Content.
+- Inspirational Content.
+- Media and Communication Services.
+
+## Vision
+
+To become a professional and internationally recognized Christian media platform that uses modern technology and communication to spread the Gospel, educate communities and positively transform society.
+
+## Mission
+
+To produce, publish and distribute quality Christian content that spreads the Word of God, promotes knowledge, inspires positive change and reaches people across nations.
+
+## Core Values
+
+- Faith.
+- Integrity.
+- Excellence.
+- Creativity.
+- Innovation.
+- Professionalism.
+- Service.
+- Community Transformation.
+
+Do not invent an institutional history, founding date, leadership names or official addresses. Leave editable placeholders until verified information is supplied.
+
+---
+
+# 3. BRANDING AND VISUAL DESIGN
+
+Create a distinctive premium visual identity for NEEMA LIGHT MEDIA.
+
+## Logo
+
+Use the official NEEMA LIGHT MEDIA logo supplied as an uploaded project asset.
+
+IMPORTANT:
+- Inspect the actual logo.
+- Extract its dominant colors.
+- Use those colors as the primary brand palette.
+- Do not replace or redesign the official logo.
+- Do not invent alternative brand colors without a clear design reason.
+- Preserve the original logo proportions.
+
+If the logo has not been uploaded yet, create a temporary logo placeholder that can easily be replaced.
+
+## Design Direction
+
+The design should be:
+
+- Modern.
+- Premium.
+- Elegant.
+- Professional.
+- Clean.
+- Inspiring.
+- International-standard.
+- Media-oriented.
+
+Use excellent typography, balanced spacing, attractive imagery, clean navigation and carefully designed content sections.
+
+Create a visual experience inspired by the content organization of major media platforms such as YouTube and BBC, but develop an original NEEMA LIGHT MEDIA identity.
+
+Do not copy their branding, layouts or proprietary elements.
+
+## Visual Requirements
+
+Include:
+- Attractive hero sections.
+- Professional video thumbnails.
+- High-quality photography.
+- Beautiful content cards.
+- Modern navigation.
+- Clear typography hierarchy.
+- Consistent buttons.
+- Subtle animations.
+- Smooth page transitions.
+- Elegant hover effects.
+- Professional footer.
+- Responsive mobile navigation.
+
+Avoid:
+- Excessive gradients.
+- Unnecessary animations.
+- Cluttered layouts.
+- Random colors.
+- Oversized text everywhere.
+- Generic template appearances.
+
+The design must be excellent on desktop, tablet and mobile.
+
+---
+
+# 4. PROJECT ARCHITECTURE
+
+Build NEEMA LIGHT MEDIA using a modular full-stack architecture.
+
+## Recommended Technology Stack
+
+Frontend:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Reusable UI components.
+- React Router or an appropriate routing solution.
+
+Backend:
+- Firebase.
+- Cloud Firestore.
+- Firebase Authentication.
+- Firebase Storage.
+- Cloud Functions where required.
+
+Other integrations:
+- YouTube video embedding.
+- WhatsApp links.
+- Social media integrations.
+- Future live streaming provider.
+- Future video delivery service.
+
+Use compatible stable technology versions.
+
+## Critical Architecture Requirement
+
+The website and future mobile application MUST use ONE CENTRALIZED BACKEND.
+
+This is one of the most important requirements of this project.
+
+The system must operate as follows:
+
+1. An administrator publishes a video through the Admin Dashboard.
+2. The video is saved once in the central database.
+3. The website retrieves and displays that video.
+4. The future mobile application retrieves the same video through the same backend.
+5. Updating the content in the Admin Dashboard updates the information available across connected platforms.
+
+The same principle must apply to:
+- News.
+- Articles.
+- Videos.
+- Services.
+- Portfolio projects.
+- Gallery images.
+- Announcements.
+- Live broadcasts.
+- Content categories.
+
+Never build separate content databases for the website and future mobile application.
+
+Use reusable services and a documented API/data access layer.
+
+The frontend must not be tightly coupled to database implementation details.
+
+Prepare the architecture for future mobile applications using the same backend.
+
+---
+
+# 5. DEVELOPMENT IN THREE PHASES
+
+The project must follow three development phases.
+
+Build the first phase as the immediate priority while preparing the architecture for the remaining phases.
+
+Do not pretend that future features are already operational.
+
+## PHASE ONE — CORE WEBSITE AND MEDIA PLATFORM
+
+This is the first implementation priority.
+
+Build these sections completely:
+
+1. Home.
+2. About Us.
+3. Our Services.
+4. Videos and Media.
+5. Portfolio.
+6. News and Updates.
+7. Contact Us.
+
+Include the following:
+- Professional responsive design.
+- Official branding.
+- Bilingual functionality.
+- Working navigation.
+- Video embedding.
+- Content categories.
+- Search interface.
+- Social media links.
+- SEO-friendly pages.
+- Shared backend foundation.
+- Reusable content architecture.
+
+The first phase must provide a polished and functional public-facing platform.
+
+## PHASE TWO — MANAGEMENT AND INTERACTIVE SYSTEM
+
+Prepare and subsequently implement:
+
+1. Admin Dashboard.
+2. Administrator authentication.
+3. Role-based permissions.
+4. Content publishing.
+5. Video management.
+6. News management.
+7. Gallery management.
+8. Portfolio management.
+9. Booking and service requests.
+10. Live Streaming.
+11. Notifications.
+
+## PHASE THREE — ADVANCED DIGITAL MEDIA ECOSYSTEM
+
+Prepare the architecture for:
+
+1. Public user accounts.
+2. Subscriber management.
+3. Advanced analytics.
+4. Mobile application.
+5. Personalized content.
+6. International expansion.
+7. Advanced broadcasting.
+8. Additional digital media services.
+
+All three phases must share the same underlying backend architecture.
+
+---
+
+# 6. PUBLIC WEBSITE — COMPLETE PAGE REQUIREMENTS
+
+## A. HOME PAGE
+
+Create an exceptional homepage that immediately communicates the identity of NEEMA LIGHT MEDIA.
+
+### Hero Section
+
+Include:
+- Official logo.
+- Brand name.
+- Official slogan.
+- A compelling introduction.
+- Professional background imagery.
+- Primary action buttons.
+
+Suggested introduction:
+
+"Welcome to NEEMA LIGHT MEDIA — A platform dedicated to spreading light, sharing truth, inspiring faith and transforming communities through Christian media and digital innovation."
+
+Buttons:
+- Explore Our Media.
+- Watch Videos.
+- Our Services.
+- Contact Us.
+
+### Homepage Content Sections
+
+Create the following sections:
+
+1. Featured Announcements.
+2. Latest Videos.
+3. Featured Bible Teachings.
+4. Latest Christian News.
+5. Featured Media Projects.
+6. Our Main Services.
+7. Upcoming Events.
+8. Live Broadcast Preview.
+9. About NEEMA LIGHT MEDIA.
+10. Newsletter Subscription.
+11. Social Media Links.
+12. Professional Footer.
+
+Each section must have a consistent visual design.
+
+Content should be dynamically loaded from the backend when connected.
+
+If no content exists, display attractive empty states rather than broken layouts.
+
+## B. ABOUT US PAGE
+
+Create a professional institutional profile.
+
+Sections:
+- Who We Are.
+- Our History.
+- Our Vision.
+- Our Mission.
+- Our Core Values.
+- Our Objectives.
+- Our Media Identity.
+- Our Slogan.
+
+Include attractive imagery and professional editorial formatting.
+
+Make institutional information editable in the future Admin Dashboard.
+
+## C. OUR SERVICES PAGE
+
+Create six main service categories.
+
+### 1. Video Production
+
+Services:
+- Recording church services.
+- Recording sermons.
+- Bible teaching videos.
+- Documentary production.
+- Interviews.
+- Promotional video production.
+
+### 2. Photography
+
+Services:
+- Event photography.
+- Church photography.
+- Portrait photography.
+- Professional institutional photography.
+
+### 3. Live Streaming
+
+Services:
+- Church service broadcasting.
+- Conferences.
+- Seminars.
+- Meetings.
+- Special events.
+
+### 4. Graphic Design
+
+Services:
+- Posters.
+- Branding.
+- Promotional designs.
+- Social media graphics.
+- Church and ministry designs.
+
+### 5. Media Production and Broadcasting
+
+Services:
+- Christian television programs.
+- Bible teaching programs.
+- Interviews.
+- Youth programs.
+- Family programs.
+- Educational content.
+
+### 6. Digital Content Distribution
+
+Services:
+- Bible teaching distribution.
+- Christian news publishing.
+- Video distribution.
+- Photography publishing.
+- Social media management.
+
+Each service page must contain:
+- Service title.
+- Professional description.
+- Relevant image.
+- Service details.
+- Benefits.
+- Request Service button.
+
+## D. VIDEOS AND MEDIA PAGE
+
+This is one of the most important sections.
+
+Create a professional video library.
+
+### Categories
+
+- Bible Teachings.
+- Sermons.
+- Church Services.
+- Christian Programs.
+- Interviews.
+- Documentaries.
+- Youth Programs.
+- Family and Community.
+- Educational Content.
+- Inspirational Messages.
+
+### Video Features
+
+Each video must support:
+- Title.
+- Description.
+- Thumbnail.
+- Video source.
+- Category.
+- Publication date.
+- Featured status.
+- Publication status.
+- View count where properly implemented.
+
+Include:
+- Featured Videos.
+- Latest Videos.
+- Most Viewed Videos.
+- Related Videos.
+- Video Search.
+- Category Filters.
+- Video Details.
+- Social Sharing.
+
+### Video Playback
+
+Support:
+- YouTube embedding.
+- Responsive video players.
+- External video URLs from supported providers.
+
+Prepare the architecture for future dedicated video hosting.
+
+Do not claim that external video sources are hosted by NEEMA LIGHT MEDIA unless they actually are.
+
+## E. PORTFOLIO PAGE
+
+Create a premium media production portfolio.
+
+Categories:
+- Video Production.
+- Photography.
+- Live Streaming.
+- Graphic Design.
+- Documentaries.
+- Church Events.
+- Media Projects.
+
+Each project must support:
+- Project title.
+- Description.
+- Category.
+- Cover image.
+- Additional images.
+- Video preview where applicable.
+- Project date.
+- Publication status.
+
+Use professional project cards and detailed project views.
+
+## F. NEWS AND UPDATES PAGE
+
+Create a modern Christian news and editorial platform.
+
+Features:
+- Featured articles.
+- Latest articles.
+- News categories.
+- Article details.
+- Cover images.
+- Publication dates.
+- Author information.
+- Search.
+- Related articles.
+- Social sharing.
+
+Prepare the content structure to support Kiswahili and English versions.
+
+Do not fabricate real news or attribute statements to real people without verified information.
+
+## G. CONTACT US PAGE
+
+Include:
+- Official phone number.
+- WhatsApp contact.
+- Email address.
+- Location.
+- Social media accounts.
+- Contact form.
+
+Use clearly identifiable placeholders until official details are provided.
+
+Contact form fields:
+- Full Name.
+- Phone Number.
+- Email Address.
+- Subject.
+- Message.
+
+Save submissions securely when backend integration is available.
+
+## H. GALLERY
+
+Include a professional gallery experience for:
+- Church Events.
+- Conferences.
+- Media Production.
+- Photography.
+- Community Activities.
+- Special Events.
+
+Support:
+- Image categories.
+- Image descriptions.
+- Full-size previews.
+- Responsive image grids.
+- Optimized image loading.
+
+The gallery must support future administration through the central content system.
+
+---
+
+# 7. BILINGUAL LANGUAGE SYSTEM
+
+The platform must support two languages.
+
+1. Kiswahili.
+2. English.
+
+Default language: Kiswahili.
+
+Add a visible language switcher in the main navigation.
+
+Requirements:
+- All navigation labels must be translated.
+- All buttons must be translated.
+- Forms must be translated.
+- Error messages must be translated.
+- Success messages must be translated.
+- Interface labels must be translated.
+- Content should support separate Swahili and English versions where available.
+
+Use a centralized translation system.
+
+Do not translate the official brand name or official slogan.
+
+Language switching should not break navigation or cause unnecessary page reloads.
+
+---
+
+# 8. ADMIN DASHBOARD — PHASE TWO
+
+Build a separate, secure administration environment.
+
+The Admin Dashboard must have a professional layout with:
+- Sidebar navigation.
+- Dashboard overview.
+- Statistics.
+- Recent activities.
+- Content management shortcuts.
+- Responsive interface.
+
+## Dashboard Overview
+
+Display:
+- Total videos.
+- Published articles.
+- Total projects.
+- Gallery images.
+- New service requests.
+- Pending requests.
+- Recent administrative activities.
+
+Only display real statistics from connected database records.
+
+## Content Management
+
+### Video Management
+
+Administrators should be able to:
+- Add videos.
+- Edit videos.
+- Delete videos.
+- Upload thumbnails.
+- Add YouTube URLs.
+- Assign categories.
+- Add descriptions.
+- Publish videos.
+- Save drafts.
+
+### News Management
+
+Administrators should be able to:
+- Create articles.
+- Edit articles.
+- Delete articles.
+- Upload cover images.
+- Add article content.
+- Assign categories.
+- Publish or save drafts.
+- Manage English and Kiswahili versions.
+
+### Portfolio Management
+
+Administrators should be able to:
+- Add projects.
+- Edit projects.
+- Delete projects.
+- Upload project images.
+- Organize categories.
+- Publish or unpublish projects.
+
+### Gallery Management
+
+Administrators should be able to:
+- Upload photographs.
+- Add descriptions.
+- Organize categories.
+- Edit image details.
+- Delete images.
+
+### Services Management
+
+Administrators should be able to:
+- Add services.
+- Edit services.
+- Delete services.
+- Update descriptions.
+- Manage images.
+- Publish or unpublish services.
+
+### Live Streaming Management
+
+Administrators should eventually be able to:
+- Add streaming links.
+- Configure broadcast providers.
+- Set broadcast status.
+- Schedule broadcasts.
+- Add event descriptions.
+- Manage upcoming broadcasts.
+
+Do not simulate live broadcasts.
+
+### Booking Management
+
+Administrators should be able to:
+- View all service requests.
+- Open individual requests.
+- View customer information.
+- Update request status.
+- Add internal notes.
+- Track completed requests.
+
+### Website Settings
+
+Allow authorized administrators to update:
+- Logo.
+- Contact details.
+- Social media URLs.
+- Homepage banners.
+- Institutional information.
+- Footer details.
+- Website settings.
+
+---
+
+# 9. BOOKING AND SERVICE REQUEST SYSTEM
+
+Build a professional booking form.
+
+Required fields:
+
+1. Full Name.
+2. Phone Number.
+3. Email Address.
+4. Requested Service.
+5. Service Location.
+6. Preferred Date.
+7. Additional Details.
+
+Available service categories:
+- Video Production.
+- Photography.
+- Live Streaming.
+- Graphic Design.
+- Media Production.
+- Other.
+
+After submission:
+- Validate form fields.
+- Save the request to Firestore.
+- Generate a unique reference number.
+- Display confirmation.
+- Make the request visible to authorized administrators.
+
+Do not expose private customer details publicly.
+
+---
+
+# 10. LIVE STREAMING AND DIGITAL BROADCASTING
+
+Live Streaming is a major part of the long-term vision.
+
+Prepare a dedicated Live Streaming page.
+
+Features:
+- Live player.
+- Live status indicator.
+- Upcoming broadcasts.
+- Broadcast schedule.
+- Previous broadcasts.
+- Broadcast descriptions.
+- Streaming provider integration.
+
+Prepare support for YouTube Live and other compatible providers.
+
+If there is no configured live broadcast, display a professional offline or upcoming broadcast screen.
+
+## Future Digital Broadcasting Vision
+
+NEEMA LIGHT MEDIA should eventually become a Christian digital broadcasting platform.
+
+A user should be able to open the website or future mobile application and access:
+
+- Bible teachings.
+- Sermons.
+- Church services.
+- Christian television programs.
+- Interviews.
+- Documentaries.
+- Educational programs.
+- Youth programs.
+- Family programs.
+- Christian news.
+- Live broadcasts.
+- Special events.
+
+Prepare a scalable Video on Demand architecture.
+
+The system should eventually support:
+- Scheduled programs.
+- Video channels.
+- Broadcast schedules.
+- Live streaming.
+- Previous broadcasts.
+- Content categories.
+- Video discovery.
+
+Use specialized video hosting and delivery infrastructure when required by audience growth.
+
+---
+
+# 11. AUTHENTICATION AND ROLE-BASED ACCESS CONTROL
+
+Use Firebase Authentication for administrator authentication.
+
+Create these roles:
+
+### Super Admin
+Full system access, including administrator management and permissions.
+
+### Administrator
+Manage website content, requests and approved settings.
+
+### Editor
+Manage articles, news and editorial content.
+
+### Media Manager
+Manage videos, photographs, media projects and galleries.
+
+Security requirements:
+- Protect administrator routes.
+- Enforce role permissions in backend security rules.
+- Secure database access.
+- Validate incoming data.
+- Implement password recovery.
+- Prevent unauthorized administrator registration.
+- Protect private customer information.
+- Keep privileged credentials out of frontend code.
+
+Do not rely only on hiding buttons to enforce permissions.
+
+Provide a secure initial Super Admin setup process.
+
+---
+
+# 12. DATABASE AND CONTENT STRUCTURE
+
+Use Cloud Firestore as the primary database.
+
+Organize collections for:
+
+- administrators.
+- users.
+- roles.
+- videos.
+- videoCategories.
+- articles.
+- newsCategories.
+- services.
+- projects.
+- gallery.
+- bookings.
+- broadcasts.
+- announcements.
+- subscribers.
+- settings.
+- activityLogs.
+
+Each content record should support appropriate fields such as:
+- Unique ID.
+- Title.
+- Description.
+- Category.
+- Language.
+- Image or media reference.
+- Creation date.
+- Update date.
+- Author.
+- Publication status.
+- Featured status.
+
+Use consistent document structures and appropriate indexes.
+
+Use Firebase Storage for supported media assets.
+
+Implement:
+- Database validation.
+- Firestore Security Rules.
+- Storage Security Rules.
+- Efficient queries.
+- Pagination.
+- Proper error handling.
+- Backup and recovery documentation.
+
+Avoid unnecessary duplication of records.
+
+---
+
+# 13. NOTIFICATIONS AND SUBSCRIBERS
+
+Prepare a subscription system.
+
+Visitors should eventually be able to subscribe to NEEMA LIGHT MEDIA updates.
+
+Subscriber features:
+- Email registration.
+- Subscriber management.
+- Subscription status.
+- Unsubscribe functionality.
+
+Prepare Firebase Cloud Messaging integration for future push notifications.
+
+Notifications may include:
+- New video published.
+- New Bible teaching.
+- Important announcements.
+- Upcoming broadcasts.
+- New articles.
+
+Do not send notifications without the required configuration and user permission.
+
+---
+
+# 14. SEARCH AND CONTENT DISCOVERY
+
+Create a global search interface.
+
+Search should support:
+- Videos.
+- Bible teachings.
+- News.
+- Articles.
+- Documentaries.
+- Services.
+- Portfolio projects.
+
+Include:
+- Search suggestions where supported.
+- Category filters.
+- Relevant results.
+- Empty states.
+- Clear search functionality.
+
+Design the search architecture so it can scale to a larger content library.
+
+---
+
+# 15. SOCIAL MEDIA INTEGRATION
+
+Prepare integrations for:
+
+- WhatsApp.
+- YouTube.
+- Facebook.
+- Instagram.
+- TikTok.
+
+Features:
+- Social media links.
+- Share buttons.
+- Video sharing.
+- Article sharing.
+- WhatsApp contact button.
+
+Use only official URLs provided by NEEMA LIGHT MEDIA.
+
+Do not invent social media usernames or accounts.
+
+Make social links editable through website settings.
+
+---
+
+# 16. FUTURE MOBILE APPLICATION
+
+The architecture must support a future mobile application.
+
+IMPORTANT:
+
+Do not build a separate backend for the mobile application.
+
+The website and mobile application must share:
+- One database.
+- One authentication system where appropriate.
+- One media management system.
+- One content publishing system.
+- One set of backend services and APIs.
+
+When an administrator publishes a video, the video should become available to the website and future mobile application through the same content system.
+
+The future mobile application should eventually support:
+- Video watching.
+- Bible teachings.
+- News.
+- Live broadcasting.
+- User accounts.
+- Subscriptions.
+- Notifications.
+- Search.
+- Content sharing.
+
+---
+
+# 17. PERFORMANCE, SECURITY AND SEO
+
+The platform must be optimized for real-world usage.
+
+Performance:
+- Optimize images.
+- Lazy-load media.
+- Use pagination.
+- Minimize unnecessary requests.
+- Optimize component rendering.
+- Use efficient database queries.
+
+Security:
+- Enforce backend authorization.
+- Protect private information.
+- Use secure configuration.
+- Validate user inputs.
+- Protect upload operations.
+- Configure database and storage rules.
+
+SEO:
+- Page titles.
+- Meta descriptions.
+- Social sharing metadata.
+- Clean URLs.
+- Semantic HTML.
+- Sitemap preparation.
+- Search engine indexing support.
+
+Accessibility:
+- Readable font sizes.
+- Good color contrast.
+- Keyboard accessibility.
+- Accessible forms.
+- Descriptive image text.
+
+---
+
+# 18. DOMAIN AND DEPLOYMENT
+
+Preferred domain:
+
+www.neemalightmedia.com
+
+Domain availability must be verified before registration.
+
+Prepare the system for custom domain connection.
+
+Provide deployment documentation explaining:
+- Firebase project configuration.
+- Environment variables.
+- Authentication setup.
+- Firestore configuration.
+- Storage configuration.
+- Security rules deployment.
+- Application deployment.
+- Custom domain connection.
+- Initial administrator creation.
+- Backup procedures.
+
+Never expose private credentials.
+
+Keep the project maintainable and portable.
+
+---
+
+# 19. ADMINISTRATIVE CONFIGURATION PLACEHOLDERS
+
+The following information will be supplied by the institution later:
+
+- Official logo.
+- Phone number.
+- WhatsApp number.
+- Official email.
+- Physical location.
+- YouTube URL.
+- Facebook URL.
+- Instagram URL.
+- TikTok URL.
+- Official institutional photographs.
+- Video content.
+- Live streaming URLs.
+
+Build configuration settings that allow administrators to add or update these details.
+
+Do not invent missing information.
+
+Use professional placeholders until the actual information is supplied.
+
+---
+
+# 20. QUALITY ASSURANCE AND TESTING
+
+Test the entire application.
+
+Check:
+- Navigation.
+- Responsive design.
+- Language switching.
+- Video playback.
+- Search functionality.
+- Form validation.
+- Database integration.
+- Image uploads.
+- Authentication.
+- Authorization.
+- Admin functionality.
+- Content publication.
+- Error handling.
+
+Do not leave non-functional buttons.
+
+Do not display false success messages.
+
+Do not use fake backend integrations.
+
+If a feature requires an external API, explain what configuration is required.
+
+Use demonstration data only where necessary and clearly distinguish it from real institutional content.
+
+---
+
+# 21. DEVELOPMENT EXECUTION INSTRUCTIONS
+
+Work systematically.
+
+## Step 1 — Project Setup
+
+Set up the project structure, dependencies, branding and reusable components.
+
+## Step 2 — Build Phase One
+
+Implement the complete public-facing website with all seven main sections.
+
+## Step 3 — Backend Foundation
+
+Configure the shared Firebase backend, database structure, media storage and reusable data access services.
+
+## Step 4 — Prepare Phase Two
+
+Prepare the architecture for the Admin Dashboard, authentication, permissions, bookings and broadcasting.
+
+## Step 5 — Prepare Phase Three
+
+Document the architecture for future user accounts, subscriptions, analytics, mobile applications and advanced broadcasting.
+
+## Step 6 — Test and Refine
+
+Test the completed functionality and resolve errors.
+
+## IMPORTANT EXECUTION RULES
+
+- Do not stop after generating a homepage.
+- Do not create a static mockup and claim it is a complete application.
+- Do not leave major navigation routes unfinished.
+- Do not fabricate official institutional details.
+- Do not expose administrator information.
+- Do not claim backend functionality without actual integration.
+- Do not simulate successful form submissions.
+- Do not implement fake live streaming.
+- Keep the project organized and maintainable.
+- Reuse components.
+- Maintain consistent branding.
+- Document unfinished integrations.
+
+If the entire project cannot be completed in one generation, work incrementally while preserving the existing architecture and code.
+
+Do not unnecessarily replace working components when continuing development.
+
+After every major implementation stage, verify that existing functionality still works.
+
+---
+
+# 22. FINAL PROJECT EXPECTATION
+
+The final product must represent a professional Christian Digital Media Institution.
+
+NEEMA LIGHT MEDIA should have:
+
+1. A beautiful and professional public website.
+2. A structured digital video library.
+3. Christian news and educational content.
+4. Professional media service presentation.
+5. A scalable central content system.
+6. A secure administration architecture.
+7. A future-ready digital broadcasting system.
+8. A shared backend for the website and future mobile application.
+9. A complete Kiswahili and English interface.
+10. A technology foundation capable of supporting international growth.
+
+The platform must be simple for visitors, manageable by administrators, secure, scalable and professional.
+
+Do not build it as a temporary website.
+
+Build it as the technological foundation of a growing Christian digital media and broadcasting institution.
+
+# OFFICIAL BRAND MESSAGE
+
+NEEMA LIGHT MEDIA
+
+**NURU KWA MATAIFA | LIGHT TO THE NATIONS**
+
+Spreading the Light. Sharing the Truth. Transforming Nations.
+
+END OF MASTER PROJECT PROMPT.
+
+---
+
+## YOUR FIRST TASK
+
+Begin by analyzing this entire project specification.
+
+Then:
+1. Establish the project architecture.
+2. Identify the required application modules.
+3. Set up the development environment.
+4. Begin implementing Phase One.
+5. Build a complete and polished responsive website.
+6. Prepare the centralized backend architecture.
+7. Clearly document what is implemented and what remains for future phases.
+
+Prioritize working functionality, excellent design, maintainable code and a scalable foundation.

@@ -1,0 +1,6 @@
+{
+  "name": "NEEMA LIGHT MEDIA",
+  "description": "NURU KWA MATAIFA | LIGHT TO THE NATIONS — Christian Digital Media Platform, Video Library, Editorial News, Live Broadcasting, and Media Production House.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
